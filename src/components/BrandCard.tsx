@@ -131,7 +131,7 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
           className="flex items-center justify-center w-[160px] flex-shrink-0 bg-[#e53935] hover:bg-[#cc2222] transition-colors"
         >
           <span className="text-white font-black text-base uppercase tracking-wide text-center px-4 leading-tight">
-            VER<br />OFERTA
+            JOGAR<br />AGORA
           </span>
         </a>
       </div>

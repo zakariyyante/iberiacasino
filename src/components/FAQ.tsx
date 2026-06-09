@@ -6,20 +6,20 @@ import { cn } from "@/lib/utils";
 
 const faqs = [
   {
-    question: "Qual é o nosso método para avaliar cassinos online?",
-    answer: "O nosso processo de avaliação é abrangente e objetivo. Analisamos os cassinos com base no seu licenciamento, protocolos de segurança, seleção de jogos, condições dos bónus, velocidade dos levantamentos e qualidade do serviço ao cliente. Apenas incluímos plataformas que satisfazem os nossos critérios rigorosos.",
+    question: "Como são selecionados e avaliados os cassinos que recomendamos?",
+    answer: "A nossa metodologia de análise assenta em critérios objetivos e verificáveis. Cada operador é examinado quanto à sua licença, medidas de segurança, diversidade de jogos, transparência nas condições dos bónus, rapidez nos pagamentos e eficácia do apoio ao cliente. Só integramos a nossa lista as plataformas que passam por este crivo exigente.",
   },
   {
-    question: "É seguro jogar nestes cassinos online?",
-    answer: "Sim, todos os cassinos apresentados na nossa plataforma estão completamente licenciados e supervisionados por entidades reguladoras. Isso garante que seguem regras rigorosas relativas à segurança dos jogadores, equidade no jogo e apostas responsáveis.",
+    question: "Posso confiar nos cassinos que o IberiaCasino recomenda?",
+    answer: "Absolutamente. Cada operador listado no IberiaCasino detém licença válida emitida por organismos reguladores reconhecidos. Isso significa que estão obrigados a cumprir normas exigentes em matéria de proteção dos utilizadores, integridade dos jogos e promoção do jogo responsável.",
   },
   {
-    question: "Como encontro o bónus de cassino mais adequado para mim?",
-    answer: "O bónus ideal varia consoante o seu estilo de jogo. Alguns utilizadores procuram correspondências de depósito significativas, enquanto outros preferem rodadas bónus ou condições de apostas mínimas. Fornecemos os detalhes essenciais de cada oferta para o ajudar a tomar uma decisão informada.",
+    question: "Que bónus de cassino se ajusta melhor ao meu perfil de jogo?",
+    answer: "A oferta mais adequada depende das suas preferências enquanto jogador. Há quem valorize os bónus de depósito com percentagens elevadas, outros preferem rodadas gratuitas ou requisitos de apostas reduzidos. Em cada ficha de cassino disponibilizamos toda a informação necessária para que possa comparar e decidir com clareza.",
   },
   {
-    question: "Os cassinos são compatíveis com dispositivos móveis?",
-    answer: "Definitivamente. Os cassinos online modernos são desenvolvidos especificamente para utilizadores móveis. A maioria oferece uma experiência fluida através do browser do seu telemóvel, e muitos disponibilizam também aplicações especializadas para iOS e Android.",
+    question: "Consigo jogar nestes cassinos a partir do telemóvel ou tablet?",
+    answer: "Sem dúvida. Os operadores que recomendamos foram pensados para funcionar em qualquer dispositivo. A esmagadora maioria oferece uma experiência otimizada via browser móvel, e vários deles disponibilizam ainda apps dedicadas para iOS e Android.",
   },
 ];
 

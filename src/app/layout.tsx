@@ -15,7 +15,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "CasinoEscolha | Avaliações dos Melhores Cassinos Online",
+  title: "IberiaCasino | Avaliações dos Melhores Cassinos Online",
   description: "Descubra os cassinos online mais bem avaliados com bónus premium e segurança verificada.",
 };
 

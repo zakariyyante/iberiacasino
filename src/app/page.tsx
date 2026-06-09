@@ -38,16 +38,16 @@ export default async function Home({
       <section className="py-20 bg-panel/20 border-y border-border">
         <div className="container mx-auto px-4">
           <div className="mb-16 text-center">
-            <h2 className="text-3xl font-bold md:text-5xl mb-4">Porque Confiar no <span className="text-primary">CasinoEscolha</span>?</h2>
-            <p className="text-foreground/60 max-w-2xl mx-auto">Fornecemos avaliações objetivas e lideradas por especialistas para garantir que encontra as plataformas de jogo mais seguras e rentáveis disponíveis hoje.</p>
+            <h2 className="text-3xl font-bold md:text-5xl mb-4">O Que Torna o <span className="text-primary">IberiaCasino</span> a Sua Melhor Escolha?</h2>
+            <p className="text-foreground/60 max-w-2xl mx-auto">As nossas análises independentes, conduzidas por profissionais experientes, guiam-no até às opções de jogo mais confiáveis e vantajosas do mercado atual.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { icon: ShieldCheck, title: "Totalmente Regulamentado", desc: "Os cassinos que apresentamos mantêm uma conformidade rigorosa com os padrões de segurança do setor." },
-              { icon: Zap, title: "Pagamentos Rápidos", desc: "Priorizamos sites que oferecem processos de levantamento eficientes e ultrarrápidos." },
-              { icon: Award, title: "Recompensas de Elite", desc: "Desbloqueie promoções especializadas e bónus de alto nível criados para a nossa comunidade." },
-              { icon: Users, title: "Opinião dos Jogadores", desc: "Experiências reais de utilizadores para lhe proporcionar uma visão transparente e honesta." }
+              { icon: ShieldCheck, title: "Operadores Licenciados", desc: "Todos os cassinos que recomendamos cumprem integralmente os requisitos legais e os padrões de segurança vigentes no setor." },
+              { icon: Zap, title: "Pagamentos Ágeis", desc: "Selecionamos plataformas reconhecidas pela rapidez nos levantamentos e pela fiabilidade dos seus sistemas financeiros." },
+              { icon: Award, title: "Promoções Exclusivas", desc: "Aceda a ofertas especiais e bónus diferenciados disponíveis apenas para os membros da nossa comunidade." },
+              { icon: Users, title: "Avaliações Reais", desc: "Compilamos experiências autênticas de jogadores para garantir uma perspetiva isenta e fundamentada em factos." }
             ].map((item, i) => (
               <div key={i} className="flex flex-col items-center text-center p-6 rounded-2xl bg-panel border border-border hover:border-primary/30 transition-all">
                 <div className="mb-4 p-3 rounded-full bg-primary/10 text-primary">
@@ -65,19 +65,19 @@ export default async function Home({
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto prose prose-invert">
-            <h2 className="text-3xl font-bold mb-6">O Seu Guia Definitivo para o Jogo Online Premium</h2>
+            <h2 className="text-3xl font-bold mb-6">Tudo o Que Precisa de Saber Sobre Cassinos Online</h2>
             <p className="mb-4">
-              Navegar no vasto universo dos cassinos digitais pode ser avassalador. No CasinoEscolha, simplificamos a sua pesquisa ao oferecer informações abrangentes e detalhes atualizados sobre as plataformas líderes do setor.
+              Escolher um cassino online entre tantas opções disponíveis pode ser uma tarefa complexa. O IberiaCasino reúne toda a informação relevante num único lugar, facilitando a sua decisão com dados atualizados sobre os melhores operadores do mercado.
             </p>
-            <h3 className="text-2xl font-bold mb-4">O Que Define um Cassino Online de Topo?</h3>
+            <h3 className="text-2xl font-bold mb-4">Critérios de um Cassino Online de Excelência</h3>
             <ul className="list-disc pl-6 mb-6 space-y-2 text-foreground/80">
-              <li><strong>Licenciamento e Conformidade:</strong> Verifique sempre se uma plataforma opera sob uma autoridade de jogo reconhecida e válida.</li>
-              <li><strong>Biblioteca de Jogos Extensa:</strong> Procure uma seleção diversificada de slots, jogos de mesa clássicos e opções de dealer ao vivo dos melhores fornecedores de software.</li>
-              <li><strong>Transações Financeiras Seguras:</strong> Os melhores sites oferecem uma variedade de métodos de pagamento protegidos, incluindo cartões principais, carteiras eletrónicas e transferências diretas.</li>
-              <li><strong>Apoio ao Cliente Dedicado:</strong> O acesso a suporte 24/7 através de múltiplos canais é fundamental para uma experiência de utilizador sem problemas.</li>
+              <li><strong>Regulação Verificada:</strong> Certifique-se de que o operador detém licença emitida por uma entidade reguladora reconhecida a nível internacional.</li>
+              <li><strong>Catálogo Diversificado:</strong> Opte por plataformas que disponibilizam um leque alargado de slots, jogos de mesa e experiências em direto com dealers reais.</li>
+              <li><strong>Métodos de Pagamento Variados:</strong> As melhores plataformas oferecem múltiplas formas de depósito e levantamento, desde cartões bancários a carteiras digitais e transferências instantâneas.</li>
+              <li><strong>Suporte Permanente:</strong> Um atendimento ao cliente disponível a qualquer hora, por diferentes vias, é indispensável para uma experiência de jogo sem contratempos.</li>
             </ul>
             <p>
-              A nossa equipa dedicada monitoriza constantemente o mercado para garantir que as nossas recomendações permanecem precisas e benéficas. Seja um jogador experiente ou um novato, estamos comprometidos a promover um ambiente de jogo seguro e responsável.
+              A nossa equipa acompanha continuamente a evolução do setor para manter as nossas sugestões rigorosas e úteis. Quer seja um jogador veterano ou esteja a dar os primeiros passos, o nosso compromisso é sempre com uma experiência de jogo saudável e equilibrada.
             </p>
           </div>
         </div>

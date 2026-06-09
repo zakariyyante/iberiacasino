@@ -6,32 +6,32 @@ export default function ResponsibleGambling() {
       <h1 className="text-4xl font-bold mb-8">Promoção do <span className="text-primary">Jogo Seguro</span></h1>
       <div className="max-w-4xl prose prose-invert">
         <p className="text-lg text-foreground/70 mb-8">
-          No CasinoEscolha, estamos dedicados a promover um ambiente de jogo seguro e responsável. Acreditamos que o jogo deve ser sempre uma atividade de lazer divertida e nunca ser encarado como uma solução financeira ou uma fuga aos desafios pessoais.
+          O IberiaCasino assume um compromisso sério com a promoção de hábitos de jogo equilibrados e conscientes. Na nossa perspetiva, jogar deve ser uma forma de entretenimento — e nunca um meio de resolver dificuldades financeiras ou emocionais.
         </p>
 
-        <h2 className="text-2xl font-bold mb-4">Boas Práticas para um Jogo Seguro</h2>
+        <h2 className="text-2xl font-bold mb-4">Como Jogar de Forma Responsável</h2>
         <ul className="list-disc pl-6 mb-8 space-y-2">
-          <li>Defina um orçamento claro e cumpra-o sem exceção.</li>
-          <li>Aposte apenas os fundos que está preparado para perder.</li>
-          <li>Evite tentar recuperar perdas aumentando as suas apostas.</li>
-          <li>Faça pausas regulares para manter uma perspetiva saudável.</li>
-          <li>Nunca jogue sob stress emocional ou pressão.</li>
+          <li>Estabeleça um limite de gastos antes de começar e respeite-o sempre.</li>
+          <li>Jogue apenas com valores que possa dispensar sem comprometer o seu quotidiano.</li>
+          <li>Nunca aumente as apostas na tentativa de recuperar perdas anteriores.</li>
+          <li>Intercale sessões de jogo com intervalos frequentes para manter o discernimento.</li>
+          <li>Abstenha-se de jogar quando estiver ansioso, stressado ou perturbado emocionalmente.</li>
         </ul>
 
-        <h2 className="text-2xl font-bold mb-4">Identificar os Sinais de Alerta</h2>
+        <h2 className="text-2xl font-bold mb-4">Reconhecer Quando o Jogo Se Torna um Problema</h2>
         <p className="mb-6">
-          Se sentir que os seus hábitos de jogo estão a tornar-se difíceis de gerir, considere o seguinte:
+          Reflita honestamente sobre o seu comportamento face ao jogo. Os seguintes sinais podem indicar que algo precisa de mudar:
         </p>
         <ul className="list-disc pl-6 mb-8 space-y-2">
-          <li>Está a usar o jogo como forma de evitar o tédio ou a infelicidade?</li>
-          <li>Sente uma necessidade imediata de jogar novamente após uma perda?</li>
-          <li>Continua a jogar até que todos os seus fundos disponíveis se esgotem?</li>
-          <li>Alguma vez escondeu a extensão das suas atividades de jogo a outras pessoas?</li>
+          <li>Recorre ao jogo para fugir de problemas, solidão ou sentimentos negativos?</li>
+          <li>Depois de perder, sente um impulso imediato para tentar recuperar o que perdeu?</li>
+          <li>Tem dificuldade em parar antes de gastar todo o dinheiro disponível?</li>
+          <li>Já omitiu ou mentiu sobre os valores que gasta ou o tempo que dedica ao jogo?</li>
         </ul>
 
-        <h2 className="text-2xl font-bold mb-4">Onde Encontrar Ajuda</h2>
+        <h2 className="text-2xl font-bold mb-4">Apoio Especializado ao Seu Alcance</h2>
         <p className="mb-6">
-          Se precisar de apoio profissional, contacte estas organizações especializadas:
+          Caso precise de orientação ou suporte profissional, as seguintes entidades estão preparadas para ajudar:
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           <div className="p-6 rounded-2xl bg-panel border border-border text-center flex flex-col items-center gap-4">

@@ -20,7 +20,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-md">
       <div className="container mx-auto flex h-32 items-center justify-between px-4">
         <Link href="/" className="flex items-center">
-          <img src="/casinoescolha_logo_transparent.png" alt="CasinoEscolha Logo" className="h-32 w-auto" />
+          <img src="/iberiacasino_logo_transparent.png" alt="IberiaCasino Logo" className="h-32 w-auto" />
         </Link>
 
         {/* Desktop Nav */}

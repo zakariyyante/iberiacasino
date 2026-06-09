@@ -8,10 +8,10 @@ interface HeroProps {
 
 const Hero = ({ headText, headParagraph }: HeroProps) => {
   const badges = [
-    { icon: ShieldCheck, text: "Certificado & Protegido" },
-    { icon: Zap, text: "Levantamentos no Mesmo Dia" },
-    { icon: Lock, text: "Documentação Mínima" },
-    { icon: Eye, text: "Privacidade em Primeiro Lugar" },
+    { icon: ShieldCheck, text: "Verificado & Seguro" },
+    { icon: Zap, text: "Pagamentos no Dia" },
+    { icon: Lock, text: "Registo Simples" },
+    { icon: Eye, text: "Dados Protegidos" },
   ];
 
   return (
@@ -51,10 +51,10 @@ const Hero = ({ headText, headParagraph }: HeroProps) => {
 
           <div className="flex flex-col gap-2 mb-8 text-sm font-medium text-foreground/80">
             <div className="flex items-center gap-2">
-              <span className="text-primary">✓</span> Licenciado & Seguro <span className="text-primary">✓</span> Pagamentos Rápidos
+              <span className="text-primary">✓</span> Regulado & Confiável <span className="text-primary">✓</span> Levantamentos Rápidos
             </div>
             <div className="text-xs text-foreground/60">
-              +18. Jogue com responsabilidade e moderação.
+              +18. Aposte de forma consciente e controlada.
             </div>
           </div>
 

@@ -9,27 +9,27 @@ export default function TermsAndConditions() {
         
         <h2 className="text-2xl font-bold mb-4">1. Aceitação do Acordo</h2>
         <p className="mb-6">
-          Ao utilizar o CasinoEscolha.com, concorda em cumprir e ficar vinculado por estes Termos e Condições. Caso discorde de qualquer parte destes termos, pedimos que cesse imediatamente a utilização do nosso site.
+          O acesso e uso do IberiaCasino.com implica a aceitação integral destes Termos e Condições. Caso não concorde com algum dos pontos aqui descritos, deverá suspender a utilização do site.
         </p>
 
         <h2 className="text-2xl font-bold mb-4">2. Elegibilidade e Restrição de Idade</h2>
         <p className="mb-6">
-          Este site destina-se exclusivamente a indivíduos com 18 anos ou mais. Ao continuar, confirma que cumpre este requisito de idade. Seguimos rigorosamente todas as leis e regulamentos de jogo aplicáveis.
+          O acesso a este site é restrito a maiores de 18 anos. Ao prosseguir a navegação, declara ter atingido a maioridade legal. Cumprimos integralmente toda a legislação e regulamentação vigente em matéria de jogo.
         </p>
 
         <h2 className="text-2xl font-bold mb-4">3. Divulgação de Afiliados</h2>
         <p className="mb-6">
-          O CasinoEscolha.com opera como uma plataforma de afiliados. Podemos receber uma comissão dos operadores de cassino presentes no nosso site quando se regista através dos nossos links. Isto não resulta em qualquer custo adicional para si.
+          O IberiaCasino.com funciona como uma plataforma de marketing de afiliados. Quando um utilizador se regista num operador parceiro através dos nossos links, podemos receber uma remuneração. Este modelo não tem qualquer impacto no preço ou nas condições que lhe são disponibilizadas.
         </p>
 
         <h2 className="text-2xl font-bold mb-4">4. Apenas para Fins Informativos</h2>
         <p className="mb-6">
-          Não somos um operador de jogo e não fornecemos serviços de apostas diretamente. A nossa plataforma destina-se apenas a fins informativos e de avaliação. Qualquer atividade de jogo ocorre em sites de terceiros, sujeita aos respetivos termos e condições.
+          O IberiaCasino.com é uma plataforma informativa e não detém licença para operar jogos de azar. Toda a atividade de apostas acontece exclusivamente nas plataformas externas dos operadores parceiros, sob os termos e condições próprios de cada um.
         </p>
 
         <h2 className="text-2xl font-bold mb-4">5. Limitação de Responsabilidade</h2>
         <p className="mb-6">
-          Embora nos esforcemos pela precisão, não podemos garantir que todas as informações no nosso site estejam completas ou isentas de erros. Não nos responsabilizamos por quaisquer perdas financeiras incorridas durante o jogo em plataformas externas.
+          Envidamos todos os esforços para manter a informação publicada atualizada e correta, mas não podemos assegurar a sua total exatidão. O IberiaCasino.com não assume responsabilidade por eventuais prejuízos resultantes da utilização de sites de terceiros.
         </p>
       </div>
     </div>

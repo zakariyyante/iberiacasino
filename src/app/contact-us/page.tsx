@@ -6,19 +6,19 @@ export default function ContactUs() {
       <h1 className="text-4xl font-bold mb-8">Entre em <span className="text-primary">Contacto</span></h1>
       <div className="max-w-2xl">
         <p className="text-lg text-foreground/70 mb-8">
-          Tem perguntas, sugestões ou precisa de ajuda? A nossa equipa está aqui para si. Contacte-nos através dos canais abaixo e responderemos o mais brevemente possível.
+          Seja para esclarecer uma dúvida, partilhar uma sugestão ou resolver um problema, estamos disponíveis. Utilize um dos canais abaixo e daremos resposta no mais curto espaço de tempo.
         </p>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           <div className="p-6 rounded-2xl bg-panel border border-border">
             <h3 className="text-xl font-bold mb-2 text-primary">Suporte Geral</h3>
             <p className="text-foreground/60 mb-4">Para todas as dúvidas e assistência:</p>
-            <a href="mailto:support@casinoescolha.com" className="text-lg font-medium hover:text-primary transition-colors">support@casinoescolha.com</a>
+            <a href="mailto:support@IberiaCasino.com" className="text-lg font-medium hover:text-primary transition-colors">support@IberiaCasino.com</a>
           </div>
           <div className="p-6 rounded-2xl bg-panel border border-border">
             <h3 className="text-xl font-bold mb-2 text-primary">Parcerias</h3>
             <p className="text-foreground/60 mb-4">Para pedidos de marketing e negócios:</p>
-            <a href="mailto:parcerias@casinoescolha.com" className="text-lg font-medium hover:text-primary transition-colors">parcerias@casinoescolha.com</a>
+            <a href="mailto:parcerias@IberiaCasino.com" className="text-lg font-medium hover:text-primary transition-colors">parcerias@IberiaCasino.com</a>
           </div>
         </div>
 

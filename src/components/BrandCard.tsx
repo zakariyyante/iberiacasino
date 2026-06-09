@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics";
-import { Star, ShieldCheck, Zap, ArrowRight } from "lucide-react";
+import { Star, Users } from "lucide-react";
 import { ApiPageBrand } from "@/lib/mockDev";
 import { getImageUrl } from "@/lib/api";
 import { getStoredGclid } from "@/lib/cookies";
@@ -41,8 +41,10 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
   };
 
   const rating = partner.rating ?? (10 - (order - 1) * 0.1);
+  const userCount = Math.max(800, 4244 - (order - 1) * 180).toLocaleString("pt-PT");
+  const isFeatured = order <= 3;
 
-  const renderStars = (size = 12) => {
+  const renderStars = (size = 13) => {
     let stars = 4;
     if (order <= 3) stars = 5;
     else if (order <= 7) stars = 4.5;
@@ -72,23 +74,19 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
   const bonusText = partner.isBonusTextOverridden ? partner.overrideBonusText : partner.bonusText;
 
   return (
-    <div className="group relative mb-4 overflow-hidden rounded-2xl border border-[#4a4b44] bg-[#3B3C36] transition-all hover:border-white/20 hover:shadow-[0_0_24px_rgba(0,0,0,0.3)]">
+    <div className="group relative mb-3 overflow-hidden rounded-xl border border-[#2a2a2a] bg-[#141414] transition-all hover:border-[#3d3d3d] hover:shadow-[0_0_20px_rgba(229,57,53,0.08)]">
 
       {/* Desktop Layout */}
-      <div className="hidden md:flex items-stretch min-h-[150px]">
+      <div className="hidden md:flex items-stretch min-h-[110px]">
 
-        {/* Col 1: Logo + Rating (casino background) */}
-        <div
-          className="relative flex flex-col items-center justify-center gap-3 w-[220px] flex-shrink-0 p-5 overflow-hidden"
-          style={{ backgroundImage: "url(/casino-new.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
-        >
-          <div className="absolute inset-0 bg-[#1a1a14]/75" />
-
-          <div className="absolute left-0 top-0 bg-blue-600 px-3 py-1 text-[11px] font-bold text-white rounded-br-lg z-10">
-            #{order}
-          </div>
-
-          <div className="relative z-10 w-full h-[80px] flex items-center justify-center">
+        {/* Col 1: Logo */}
+        <div className="relative flex items-center justify-center w-[200px] flex-shrink-0 bg-[#1c1c1c] border-r border-[#2a2a2a] overflow-hidden">
+          {isFeatured && (
+            <div className="absolute top-0 left-0 bg-[#e53935] text-white text-[10px] font-bold px-3 py-1 rounded-br-lg z-10 uppercase tracking-wide">
+              Escolha em Destaque
+            </div>
+          )}
+          <div className="w-full h-[70px] flex items-center justify-center px-6 mt-3">
             <img
               src={getImageUrl(partner.logo)}
               alt={partner.name}
@@ -96,91 +94,59 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
               onError={(e) => (e.currentTarget.src = "/placeholder.svg")}
             />
           </div>
-
-          <div className="relative z-10 flex flex-col items-center gap-1">
-            <div className="flex items-center gap-1.5">
-              {renderStars(14)}
-              <span className="text-sm font-bold text-white">{rating.toFixed(1)}/5</span>
-            </div>
-            <div className="text-[10px] text-white/50 uppercase tracking-wider">VERIFICADO OFICIAL</div>
-          </div>
         </div>
 
-        {/* Col 2: Name + Bonus + Payment icons */}
-        <div className="flex flex-col justify-center gap-2 px-7 py-5 flex-1 border-l border-white/10">
-          <div className="flex items-center gap-2 flex-wrap">
-            <span className="text-base font-bold text-white">{partner.name}</span>
-            <span className="flex items-center gap-1 bg-blue-600/20 text-blue-300 text-[10px] font-semibold px-2 py-0.5 rounded-full border border-blue-500/30">
-              <ShieldCheck size={9} />
-              VERIFICADO
-            </span>
+        {/* Col 2: Score */}
+        <div className="flex flex-col justify-center gap-1 px-6 py-4 w-[200px] flex-shrink-0 border-r border-[#2a2a2a]">
+          <div className="text-[10px] font-medium text-white/40 uppercase tracking-widest">PONTUAÇÃO GERAL</div>
+          <div className="text-4xl font-black text-white leading-none">{rating.toFixed(1)}</div>
+          <div className="mt-1">{renderStars(13)}</div>
+          <div className="flex items-center gap-1 mt-2 text-[11px] text-white/50">
+            <Users size={11} className="flex-shrink-0" />
+            <span>Utilizadores Interessados ({userCount})</span>
           </div>
+          <a
+            href={linkUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleCtaClick}
+            className="mt-0.5 text-[11px] text-[#e53935] hover:underline"
+          >
+            Ver Resumo
+          </a>
+        </div>
 
-          <div className="text-[10px] font-bold text-blue-400 uppercase tracking-wider">BÓNUS DE BOAS-VINDAS</div>
+        {/* Col 3: Offer */}
+        <div className="flex flex-col justify-center gap-2 px-8 py-4 flex-1 border-r border-[#2a2a2a]">
+          <div className="text-[10px] font-medium text-white/40 uppercase tracking-widest">Oferta de Entrada</div>
           <div className="text-2xl font-black text-white leading-tight">{bonusText}</div>
-
-          <div className="flex items-center gap-2 mt-1">
-            {["MB", "VISA", "MC", "Skrill"].map((p) => (
-              <span
-                key={p}
-                className="text-[9px] font-bold text-white/50 border border-white/15 rounded px-1.5 py-0.5 bg-white/5"
-              >
-                {p}
-              </span>
-            ))}
-          </div>
-        </div>
-
-        {/* Col 3: Features */}
-        <div className="flex flex-col justify-center gap-3 px-7 py-5 w-[230px] flex-shrink-0 border-l border-white/10">
-          <div className="flex items-center gap-2.5 text-[13px] text-white/80">
-            <span className="text-green-400 font-bold text-base leading-none">✓</span>
-            <ShieldCheck size={13} className="text-green-400" />
-            Licenciado
-          </div>
-          <div className="flex items-center gap-2.5 text-[13px] text-white/80">
-            <span className="text-green-400 font-bold text-base leading-none">✓</span>
-            <Zap size={13} className="text-green-400" />
-            Pagamentos Rápidos
-          </div>
-          <div className="flex items-center gap-2.5 text-[13px] text-white/80">
-            <span className="text-green-400 font-bold text-base leading-none">✓</span>
-            Depósito Mín. €10
-          </div>
         </div>
 
         {/* Col 4: CTA */}
-        <div className="flex flex-col items-center justify-center gap-3 px-6 py-5 w-[175px] flex-shrink-0 border-l border-white/10">
-          <a
-            href={linkUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={handleCtaClick}
-            className="flex items-center justify-center gap-1.5 w-full rounded-lg bg-blue-600 hover:bg-blue-500 px-5 py-3.5 text-center text-[13px] font-bold text-white uppercase tracking-wide transition-all shadow-[0_4px_0_#1e3a8a] active:shadow-none active:translate-y-[3px]"
-          >
-            JOGAR AGORA <ArrowRight size={14} />
-          </a>
-          <div className="flex items-center gap-1.5 text-[10px] text-green-400">
-            <span className="w-1.5 h-1.5 rounded-full bg-green-400 flex-shrink-0" />
-            PAGAMENTO INSTANTÂNEO
-          </div>
-        </div>
+        <a
+          href={linkUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={handleCtaClick}
+          className="flex items-center justify-center w-[160px] flex-shrink-0 bg-[#e53935] hover:bg-[#cc2222] transition-colors"
+        >
+          <span className="text-white font-black text-base uppercase tracking-wide text-center px-4 leading-tight">
+            VER<br />OFERTA
+          </span>
+        </a>
       </div>
 
       {/* Mobile Layout */}
-      <div className="flex md:hidden">
-        {/* Left: Logo + Rating */}
-        <div
-          className="relative flex flex-col items-center justify-center gap-2 w-[150px] flex-shrink-0 p-4 overflow-hidden"
-          style={{ backgroundImage: "url(/casino-new.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}
-        >
-          <div className="absolute inset-0 bg-[#1a1a14]/75" />
+      <div className="flex md:hidden items-stretch min-h-[100px]">
 
-          <div className="absolute left-0 top-0 bg-blue-600 px-2 py-0.5 text-[9px] font-bold text-white rounded-br-md z-10">
-            #{order}
-          </div>
-
-          <div className="relative z-10 w-full h-[56px] flex items-center justify-center">
+        {/* Left: Logo */}
+        <div className="relative flex items-center justify-center w-[130px] flex-shrink-0 bg-[#1c1c1c] border-r border-[#2a2a2a] overflow-hidden">
+          {isFeatured && (
+            <div className="absolute top-0 left-0 bg-[#e53935] text-white text-[9px] font-bold px-2 py-0.5 rounded-br-md z-10 uppercase leading-tight">
+              Destaque
+            </div>
+          )}
+          <div className="w-full h-[52px] flex items-center justify-center px-4 mt-3">
             <img
               src={getImageUrl(partner.logo)}
               alt={partner.name}
@@ -188,35 +154,30 @@ const BrandCard = ({ partner, order, isMobile: isMobileDevice }: BrandCardProps)
               onError={(e) => (e.currentTarget.src = "/placeholder.svg")}
             />
           </div>
-
-          <div className="relative z-10 flex flex-col items-center gap-0.5">
-            <div className="flex items-center gap-1">
-              {renderStars(11)}
-              <span className="text-[10px] font-bold text-white">{rating.toFixed(1)}/5</span>
-            </div>
-            <div className="text-[8px] text-white/50 uppercase tracking-wider">VERIFICADO OFICIAL</div>
-          </div>
         </div>
 
-        {/* Right: Bonus + CTA */}
-        <div className="flex flex-col justify-center gap-3 flex-1 px-4 py-4">
-          <div>
-            <div className="text-[9px] font-bold text-blue-400 uppercase tracking-wider mb-0.5">BÓNUS DE BOAS-VINDAS</div>
-            <div className="text-sm font-bold text-white leading-snug">{bonusText}</div>
+        {/* Middle: Score + Offer */}
+        <div className="flex flex-col justify-center gap-1.5 flex-1 px-4 py-3 border-r border-[#2a2a2a]">
+          <div className="flex items-baseline gap-1.5">
+            <span className="text-2xl font-black text-white leading-none">{rating.toFixed(1)}</span>
+            {renderStars(10)}
           </div>
-          <a
-            href={linkUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={handleCtaClick}
-            className="flex items-center justify-center gap-1 rounded-lg bg-blue-600 hover:bg-blue-500 px-4 py-2.5 text-center text-xs font-bold text-white uppercase tracking-wider transition-all shadow-[0_3px_0_#1e3a8a] active:shadow-none active:translate-y-[2px]"
-          >
-            JOGAR AGORA <ArrowRight size={11} />
-          </a>
-          <div className="text-[8px] text-white/30 italic leading-tight">
-            *Depósito mín. €10. Aplicam-se T&Cs.
-          </div>
+          <div className="text-[9px] text-white/40 uppercase tracking-wider">Oferta de Entrada</div>
+          <div className="text-sm font-bold text-white leading-snug">{bonusText}</div>
         </div>
+
+        {/* Right: CTA */}
+        <a
+          href={linkUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={handleCtaClick}
+          className="flex items-center justify-center w-[90px] flex-shrink-0 bg-[#e53935] hover:bg-[#cc2222] transition-colors"
+        >
+          <span className="text-white font-black text-xs uppercase tracking-wide text-center px-2 leading-tight">
+            VER<br />OFERTA
+          </span>
+        </a>
       </div>
     </div>
   );
